@@ -72,7 +72,7 @@ Following are the policies to attach to role
            ]
         }
      
-    2) GlueInvokePolicy
+    2. GlueInvokePolicy
 
     {
        "Version": "2012-10-17",
