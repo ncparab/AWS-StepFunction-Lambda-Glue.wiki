@@ -37,17 +37,9 @@ any scale.
 
 * Attach new created policies to step function. Click on ``Attach Policy``.
 
-<kbd>![Step 7](https://github.com/ncparab/AWS-StepFunction-Lambda Glue/blob/master/docs/images/stepfunctionrolepolicy.png)<kbd>
-
 <kbd>![Step 7](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/stepfunctionrolepolicy1.png)<kbd>
 
-* Review and Save the policy and click the ``Next:Tags``.
-
-<kbd>![Step 8](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/step8.png)<kbd>
-
-* Attache the policies to role 
-
-<kbd>![Step 6](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/step6.png)<kbd>
+<kbd>![Step 7](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/stepfunctionrolepolicy1.png)<kbd>
 
 * review and name the role and create it.
 
@@ -55,7 +47,7 @@ any scale.
 
 * Configure the state machine with the created role as follows
 
-<kbd>![Step 11](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/step11.png)<kbd>
+<kbd>![Step 11](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/IAMRolefor%20execution.png)<kbd>
 
 * DashBoard is looks like this.
 
