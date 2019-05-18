@@ -35,62 +35,19 @@ any scale.
 
 <kbd>![Step 5](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/step5.png)<kbd>
 
-* Attach new created policies to step function. Click on ``Create Policy``.
+* Attach new created policies to step function. Click on ``Attach Policy``.
 
-<kbd>![Step 7](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/step7.png)<kbd>
+<kbd>![Step 7](https://github.com/ncparab/AWS-StepFunction-Lambda Glue/blob/master/docs/images/stepfunctionrolepolicy.png)<kbd>
+
+<kbd>![Step 7](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/stepfunctionrolepolicy1.png)<kbd>
 
 * Review and Save the policy and click the ``Next:Tags``.
 
 <kbd>![Step 8](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/step8.png)<kbd>
 
-
-Following are the policies to attach to role
-
-    1. LambdaInvokePolicy
-
-     {
-       "Version": "2012-10-17",
-        "Statement": [
-          {
-               "Sid": "VisualEditor0",
-               "Effect": "Allow",
-               "Action": [
-                   "lambda:CreateFunction",
-                   "lambda:InvokeFunction",
-                   "lambda:GetLayerVersion",
-                   "lambda:GetEventSourceMapping",
-                   "lambda:ListTags",
-                   "lambda:GetFunction",
-                   "lambda:GetAccountSettings",
-                   "lambda:GetFunctionConfiguration",
-                   "lambda:GetAlias",
-                   "lambda:GetLayerVersionPolicy",
-                   "lambda:GetPolicy"
-               ],
-               "Resource": "*"
-             }
-           ]
-        }
-     
-    2. GlueInvokePolicy
-
-    {
-       "Version": "2012-10-17",
-       "Statement": [
-           {
-               "Sid": "VisualEditor0",
-               "Effect": "Allow",
-               "Action": "glue:*",
-               "Resource": "*"
-             }
-          ]
-       }
-
-
 * Attache the policies to role 
 
 <kbd>![Step 6](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/step6.png)<kbd>
-
 
 * review and name the role and create it.
 
