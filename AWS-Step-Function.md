@@ -37,7 +37,7 @@ any scale.
 
 * Attach new created policies to step function. Click on ``Attach Policy``.
 
-<kbd>![Step 7](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/stepfunctionrolepolicy1.png)<kbd>
+<kbd>![Step 7](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/stepfunctionrolepolicy.png)<kbd>
 
 <kbd>![Step 7](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/stepfunctionrolepolicy1.png)<kbd>
 
