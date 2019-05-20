@@ -19,7 +19,7 @@ any scale.
 
 * Define the state and click next 
 
-<kbd>![Step 2](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/lambdaandglue.png)<kbd>
+<kbd>![Step 2](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/2019-05-20_07-32.png)<kbd>
 
 ## STEP 2 : Configure your state machine
 
