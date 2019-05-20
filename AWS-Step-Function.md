@@ -43,7 +43,7 @@ any scale.
 
 * review and name the role and create it.
 
-<kbd>![Step 10](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/step10.png)<kbd>
+<kbd>![Step 10](https://github.com/ncparab/AWS-StepFunction-Lambda-Glue/blob/master/docs/images/stepfunctionrole.png)<kbd>
 
 * Configure the state machine with the created role as follows
 
